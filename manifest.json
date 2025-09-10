@@ -1,0 +1,17 @@
+{
+  "name": "Upload to Mirri",
+  "id": "1474687653730574191",
+  "api": "1.0.0",
+  "main": "code.js",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": ["figma", "figjam"],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://mirri.link/api/get-url",
+      "https://schof-link-files.s3-accelerate.amazonaws.com"
+    ],
+    "reasoning": "Mirri needs to access the internet to upload files."
+  }
+}
